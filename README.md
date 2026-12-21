@@ -22,30 +22,9 @@ Cụ thể:
 
 **Bản sao được lưu giữ không đồng nghĩa với quyền sở hữu bản quyền.**
 
-## Nguyên tắc lưu trữ
-
-Kho ưu tiên ghi nhận và bảo tồn thông tin, nguồn gốc và tình trạng của từng tác phẩm. Khi có thể, hồ sơ phim sẽ bao gồm:
-
-- Tên gốc và tên tiếng Việt.
-- Năm sản xuất, ngày phát hành và quốc gia/vùng lãnh thổ.
-- Đạo diễn, hãng sản xuất, diễn viên và ê-kíp.
-- Tình trạng bản phim: còn tồn tại, thất lạc, thiếu đoạn, hư hỏng hoặc chưa xác minh.
-- Thông tin về bản số hóa, định dạng và nguồn gốc tư liệu.
-- Nguồn tham khảo từ viện lưu trữ, thư viện, báo chí và danh mục điện ảnh.
-
-Thông tin chưa được xác minh sẽ được ghi chú rõ ràng; hình ảnh hoặc tư liệu chưa xác định nguồn gốc sẽ không được giới thiệu như tư liệu phim chính thức.
-
 ## Tôn trọng quyền của bên nắm giữ quyền
 
 Dự án tôn trọng quyền của các chủ sở hữu và bên nắm giữ quyền hợp pháp. Việc một tài liệu được lưu trữ hoặc nhắc đến trong repository không tự động chứng minh rằng tài liệu đó thuộc phạm vi công cộng hoặc được phép phân phối.
-
-Nếu có yêu cầu liên quan đến bản quyền hoặc quyền sở hữu trí tuệ, vui lòng mở GitHub Issue hoặc liên hệ người quản lý repository. Hãy cung cấp đường dẫn tài liệu liên quan, thông tin về quyền của người yêu cầu và nội dung đề nghị xử lý. Yêu cầu sẽ được xem xét; tài liệu đang có tranh chấp có thể bị hạn chế truy cập trong thời gian xác minh.
-
-## Đóng góp
-
-Cộng đồng có thể đóng góp thông tin lịch sử, tên phim gốc, bản dịch, dữ liệu diễn viên, nguồn lưu trữ, hình ảnh có nguồn gốc rõ ràng và các đính chính có dẫn chứng.
-
-Không gửi thông tin sai lệch, giả mạo nguồn gốc hoặc tài liệu mà người đóng góp biết rõ mình không có quyền cung cấp.
 
 ## Tuyên bố miễn trừ
 
